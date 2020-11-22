@@ -10,6 +10,4 @@ The default *ESP32 Outputs GPIOs* are:
 
 **IMPORTANT:** The moment you start is when, ***for your safety, you should pay close attention to their electrical connections***. Whenever you are going to make changes to the connection make sure you have disconnected the AC connector, otherwise there may be a risk of electrocution. The following link from *Panasonic* company has safety tips when handling Relays. [Relays Cautions for Use - Panasonic](https://www3.panasonic.biz/ac/e/control/relay/cautions_use/index.jsp)
 
-![](https://github.com/lukinias/iot_pet_feeder/blob/main/images_and_videos/ESPReceiver.png)
-
 [Back to the wiki](https://github.com/lukinias/iot_pet_feeder/wiki)
