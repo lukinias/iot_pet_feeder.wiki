@@ -12,4 +12,10 @@ This step is very important if you want to make a connection to the gateway. The
 }
 ```
 
+### Run the script IOTA check balance
+```
+cd iot_pet_feeder/iota_check_balance
+python iota_check_balance.py
+```
+
 [Back to the wiki](https://github.com/lukinias/iot_pet_feeder/wiki)
