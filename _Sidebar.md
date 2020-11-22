@@ -6,6 +6,6 @@
 * Software
   + [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway)
   + [Keepy](https://github.com/iot2tangle/Keepy)
-  + [Firmware Build and flash](https://github.com/lukinias/iot_pet_feeder/wiki)
+  + [Firmware Build and flash](https://github.com/lukinias/iot_pet_feeder/wiki/Firmware-Build-and-flash)
   + [IOTA Check Balance](https://github.com/lukinias/iot_pet_feeder/wiki)
 * [Demo Video](https://www.youtube.com/watch?v=-DDvUMLApsM)
