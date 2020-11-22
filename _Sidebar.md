@@ -1,7 +1,7 @@
 ![IoT Pet Feeder](https://raw.githubusercontent.com/lukinias/iot_pet_feeder/main/images_and_videos/logo.png)
 
 * Hardware
-  + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki)
+  + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki/Bill-of-materials)
   + [Connections](https://github.com/lukinias/iot_pet_feeder/wiki)
 * Software
   + [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway)
