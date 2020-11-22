@@ -2,7 +2,7 @@
 
 * Hardware
   + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki/Bill-of-materials)
-  + [Connections](https://github.com/lukinias/iot_pet_feeder/wiki)
+  + [Connections](https://github.com/lukinias/iot_pet_feeder/wiki/Connections)
 * Software
   + [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway)
   + [Keepy](https://github.com/iot2tangle/Keepy)
