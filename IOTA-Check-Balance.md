@@ -6,7 +6,7 @@ The *config.json* file must be opened and modified, this file is in the director
 This step is very important if you want to make a connection to the gateway. The *keepy_address* that will have the *I2T Keepy Host* running, the *device_id* you define here must be between the devices you set in on the *Gateway configuration file* and the *channel* is the feeder address to getting the updated balance. 
 ```
 {
-    "keepy_address":"http://127.0.0.1:3002",
+    "keepy_address":"http://YOUR_KEEPY_HOST:3002",
     "device_id":"ESP32-PETFEEDER",
     "channel":"XOWGPCTLGXHHEFQXJIAAXXRKDJBQYEYIFEDTTNJJOVGLFAWYDKCLTKJQBADZPYGMIPHTLMCTN9TM9LZICOIOQMQACW"
 }
