@@ -2,7 +2,7 @@
 ![IoT Pet Feeder](https://raw.githubusercontent.com/lukinias/iot_pet_feeder/main/images_and_videos/logo.png)
 
 ## Description
-Esta prueba the concepto fue pensado para ser implementado en la vía pública y que la gente pague con iotas por comida y agua para su mascota.
+Esta proof of concept fue pensado para ser implementado en la vía pública y que la gente pague con iotas por comida y agua para su mascota.
 
 This code will allow you to ***collect information/data from the Tangle (Streams Channel)*** that was or is being sent from a *sending device* and then ***decode the json data*** and *save it in variables*. This will allow the feeder to ***drop food and water***.
 
