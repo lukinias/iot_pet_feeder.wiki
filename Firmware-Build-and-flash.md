@@ -1,3 +1,8 @@
+# Download Firmware on ESP32
+This repository uses the ***Iot2Tangle C Core receiver devices*** adapted for ***ESP32-FreeRTOS*** offered in the official *Espressif Toolchain ESP-IDF SDK*. Once the SDK is installed you will have all the tools to compile and download the program on your ESP32.
+
+Remember that for ESP32 to be taking data **you must have a Keepy instance running on some endpoint that ESP32 can reach**.
+
 ## 1) Install ESP-IDF SDK:
 ### Windows:
 The easiest way to install ESP-IDF and their prerequisites is to download the ESP-IDF Tools installer from this URL:
