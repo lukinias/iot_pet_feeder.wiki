@@ -77,6 +77,13 @@ idf.py -p COM1 flash    # COM1 is an Windows port example, you must put your por
 ```
 Upon completion, the firmware is downloaded to your ESP32. If the *Keepy* is configured correctly ***you will reading data from Tangle via Streams and executing actions from there***.
 
+### 5) Add the device name in the streams-gateway config:
+Configure the streams-gateway:
+```
+nano config.json
+```
+Add the device name *ESP32-PETFEEDER* in the **whitelisted_device_ids** section to whitelist the device in the configuration file.
+
 
 # Debugging
 ## Open Serial Monitor
