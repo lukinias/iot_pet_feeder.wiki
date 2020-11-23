@@ -1,6 +1,9 @@
 # Welcome to the IOTA Pet Feeder wiki!
 ![IoT Pet Feeder](https://raw.githubusercontent.com/lukinias/iot_pet_feeder/main/images_and_videos/logo.png)
 
+## Demo video
+[IOTA Pet Feeder in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
+
 ## Description
 Esta proof of concept fue pensado para ser implementado en la vía pública y que la gente pague con iotas por comida y agua para sus mascotas.
 
