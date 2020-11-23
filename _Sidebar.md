@@ -4,10 +4,10 @@
 
 [See the **IOTA Pet Feeder** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
 
-* Hardware
+* **Hardware**
   + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki/Bill-of-materials)
   + [Connections](https://github.com/lukinias/iot_pet_feeder/wiki/Connections)
-* Software
+* **Software**
   + [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway)
   + [Keepy](https://github.com/iot2tangle/Keepy)
   + [Firmware Build and flash](https://github.com/lukinias/iot_pet_feeder/wiki/Firmware-Build-and-flash)
