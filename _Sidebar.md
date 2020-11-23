@@ -4,7 +4,7 @@
 
 [See the **IOTA Pet Feeder** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
 
-### Requirements and installation
+#### Requirements and installation
 * *Hardware*
   + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki/Bill-of-materials)
   + [Connections](https://github.com/lukinias/iot_pet_feeder/wiki/Connections)
