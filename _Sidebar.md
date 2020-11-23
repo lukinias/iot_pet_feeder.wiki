@@ -2,7 +2,7 @@
 
 [**Home**](https://github.com/lukinias/iot_pet_feeder/wiki)
 
-[See the IOTA Pet Feeder in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
+[See the **IOTA Pet Feeder** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
 
 * Hardware
   + [BOM](https://github.com/lukinias/iot_pet_feeder/wiki/Bill-of-materials)
