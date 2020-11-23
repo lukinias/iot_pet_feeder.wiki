@@ -43,7 +43,7 @@ The *config.h* file must be opened and modified, this file is in the directory *
 This step is very important if you want to make a connection to the gateway. Your *WiFi Credentials*, the *address* and *port* that will have the *I2T Keepy Host* running, the *Device Id*, and others configurations. The *Id Name Device* you define here must be between the devices you set in on the *Gateway configuration file*. 
 ```
 /* Device */
-const char* id_name = "ESP32-Receiver";
+const char* id_name = "ESP32-PETFEEDER";
 
 /* Network Configuration */
 const char* ssid_WiFi = "mySSID";
