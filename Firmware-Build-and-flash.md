@@ -82,7 +82,7 @@ Configure the streams-gateway:
 ```
 nano config.json
 ```
-Add the device name *ESP32-PETFEEDER* in the **whitelisted_device_ids** section to whitelist the device in the configuration file.
+Add the device name **ESP32-PETFEEDER** in the *whitelisted_device_ids* section to whitelist the device in the configuration file.
 
 
 # Debugging
