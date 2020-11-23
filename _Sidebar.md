@@ -4,7 +4,7 @@
 
 [See the **IOTA Pet Feeder** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
 
-[3D Structure Design for printing](https://github.com/lukinias/iot_pet_feeder)
+[3D Structure Design for printing](https://github.com/lukinias/iot_pet_feeder/wiki/3D-Structure-Design-for-printing)
 
 #### Requirements and installation
 * *Hardware*
