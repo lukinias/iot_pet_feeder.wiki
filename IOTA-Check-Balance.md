@@ -1,9 +1,9 @@
-Este es un pequeño script en python que controla el saldo del pet feeder y al detectar una actualización envía un json a la tangle para ser recuperado por el pet feeder.
+This is a simple script in python that controls the pet feeder balance. When the script detects an update in the balance, it sends a json to the tangle, which is in turn received by the pet feeder.
 
 ### Edit the file config.json
 The *config.json* file must be opened and modified, this file is in the directory *'iot_pet_feeder/iota_check_balance/'* of the repository.
 
-This step is very important if you want to make a connection to the gateway. The *keepy_address* that will have the *I2T Keepy Host* running, the *device_id* you define here must be between the devices you set in on the *Gateway configuration file* and the *channel* is the feeder address to getting the updated balance. 
+This step is very important if you want to make a connection to the gateway. The *keepy_address* is where the *I2T Keepy Host* will be running. The *device_id* you define here must be between the devices you set on the *Gateway configuration file*. The *channel* is the feeder address to get the updated balance. 
 ```
 {
     "keepy_address":"http://YOUR_KEEPY_HOST:3002",
