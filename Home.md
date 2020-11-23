@@ -2,7 +2,7 @@
 ![IoT Pet Feeder](https://raw.githubusercontent.com/lukinias/iot_pet_feeder/main/images_and_videos/logo.png)
 
 ## Demo video
-[See the ***IOTA Pet Feeder*** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
+[See the **IOTA Pet Feeder** in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
 
 ## Description
 This proof of concept was designed to be implemented on the street so people can buy on-the-go food and water for their pets while they are walking them or even for people to buy food for strays in need.
