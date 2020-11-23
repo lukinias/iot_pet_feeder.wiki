@@ -9,4 +9,4 @@
   + [Keepy](https://github.com/iot2tangle/Keepy)
   + [Firmware Build and flash](https://github.com/lukinias/iot_pet_feeder/wiki/Firmware-Build-and-flash)
   + [IOTA Check Balance](https://github.com/lukinias/iot_pet_feeder/wiki/IOTA-Check-Balance)
-* [Demo Video](https://www.youtube.com/watch?v=-DDvUMLApsM)
+* [See the IOTA Pet Feeder in action](https://www.youtube.com/watch?v=-DDvUMLApsM)
